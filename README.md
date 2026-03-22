@@ -1,9 +1,9 @@
 # 정수현 | Unity Client Developer 🎮
 
-> 모바일 MMORPG **조선협객전2M** 클라이언트 개발
-> 모바일 MMORPG **MetinM** 클라이언트 개발
-> 모바일 MMORPG **신규 프로젝트** 클라이언트 개발 
-> Addressables / 대규모 번들 최적화 / 빌드 자동화 / 라이브 운영 경험
+- 모바일 MMORPG **조선협객전2M** 클라이언트 개발
+- 모바일 MMORPG **MetinM** 클라이언트 개발
+- 모바일 MMORPG **신규 프로젝트** 클라이언트 개발 
+- Addressables / 대규모 번들 최적화 / 빌드 자동화 / 라이브 운영 경험
 
 ---
 
