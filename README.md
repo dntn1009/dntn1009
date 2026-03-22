@@ -1,12 +1,15 @@
 # 정수현 | Unity Client Developer 🎮
 
-> 모바일 MMORPG **조선협객전2M(MetinM)** 클라이언트 개발  
+> 모바일 MMORPG **조선협객전2M** 클라이언트 개발
+> 모바일 MMORPG **MetinM** 클라이언트 개발
+> 모바일 MMORPG **신규 프로젝트** 클라이언트 개발 
 > Addressables / 대규모 번들 최적화 / 빌드 자동화 / 라이브 운영 경험
 
 ---
 
 ## 👨‍💻 About Me
 - Unity 2022 LTS 기반 모바일 MMORPG 클라이언트 개발
+- Unity 6000 기반 모바일 MMORPG 클라이언트 개발
 - Addressables / AssetBundle 구조 전환 및 메모리 최적화
 - Jenkins & Batch 기반 자동 빌드 파이프라인 구축
 - PlayStore / Galaxy / OneStore / iOS 멀티 스토어 대응
